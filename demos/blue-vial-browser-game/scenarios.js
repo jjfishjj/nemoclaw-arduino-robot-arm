@@ -601,4 +601,8 @@
   updateScenarioUI(initialScenario);
   requestAnimationFrame(animateScenario);
   requestAnimationFrame(updateMockOverlay);
+  const floatingPanelScript = document.createElement('script');
+  floatingPanelScript.src = './floating-panels.js';
+  floatingPanelScript.async = false;
+  document.body.appendChild(floatingPanelScript);
 })();
